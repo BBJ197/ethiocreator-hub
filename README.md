@@ -23,7 +23,7 @@ Open http://localhost:5173 and check http://127.0.0.1:3000/api/v1/health. Develo
 | abdusalam | Abdusalam | Challenges, entries, winners, report and demo |
 | aymen | Aymen | Deals, fictional contracts, listings and promotions |
 | dawit | Dawit | QA and test automation in `qa/dawit/` — API tests, bilingual browser checks, responsive layouts and test reports |
-| — | Birhanu | Pull request reviewer only |
+| — | Birhanu | review, controle and coordinate |
 
 For example, run `git switch beamlak` if you are Beamlak. Use your own branch name. Work from the repository root using the [shared contract](docs/CONTRACT.md). Feature owners can find their briefs in [docs/prompts](docs/prompts). Dawit uses his separate QA brief. The initial skeleton already exists. Keep the current structure. Use temporary test fixtures if dependencies are missing. Document unconnected parts.
 
