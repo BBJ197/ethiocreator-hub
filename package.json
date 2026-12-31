@@ -1,0 +1,19 @@
+{
+  "name":"ethiocreator-hub",
+  "version":"0.1.0",
+  "private":true,
+  "type":"module",
+  "engines":{"node":">=22.12.0"},
+  "scripts":{
+    "dev":"concurrently -k -n api,web \"npm run dev:api\" \"npm run dev:web\"",
+    "dev:api":"node --watch api/src/server.js",
+    "dev:web":"vite web",
+    "build":"vite build web",
+    "start":"node api/src/server.js",
+    "test":"node --experimental-vm-modules node_modules/jest/bin/jest.js --runInBand",
+    "db:migrate":"node api/src/db/migrate.js"
+  },
+  "jest":{"transform":{},"testEnvironment":"node"},
+  "dependencies":{"dotenv":"^17.2.3","express":"^5.1.0","pg":"^8.16.3","react":"^19.2.0","react-dom":"^19.2.0","react-router-dom":"^7.9.6"},
+  "devDependencies":{"concurrently":"^9.2.1","jest":"^30.2.0","supertest":"^7.1.4","vite":"^7.2.2"}
+}
